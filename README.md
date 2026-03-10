@@ -2,8 +2,11 @@
 
 ## Kurulum
 ```bash
-cd ~/Desktop/Projects/face-recognition
+git clone https://github.com/omandiraci/face-recognition.git
+cd face-recognition
+python3 -m venv .venv
 source .venv/bin/activate
+pip install facenet-pytorch opencv-python pillow numpy
 ```
 
 ## Calistirma
